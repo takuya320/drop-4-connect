@@ -12,6 +12,10 @@ updates:
       - dependency-name: "typescript"
         versions:
           - ">=7.0.0"
+      # ts-loader 10 requires TypeScript >=7.1; unblock together with typescript.
+      - dependency-name: "ts-loader"
+        versions:
+          - ">=10.0.0"
     groups:
       all-dependencies:
         patterns:
